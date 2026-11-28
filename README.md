@@ -374,8 +374,8 @@ The output image contains:
 - Terminal output containing detected banknotes and the total value.
 - A low-confidence warning when another denomination has a relatively similar matching score.
 
-[MNT Detection Result](output/mnt_detection.png)
-[USD Detection Result](output/usd_detection.png)
+[MNT Detection Result](output/mnt_detection.jpg)
+[USD Detection Result](output/usd_detection.jpg)
 
 ## Limitations
 
